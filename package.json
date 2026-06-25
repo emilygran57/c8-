@@ -3,6 +3,9 @@
     "@11ty/eleventy": "^3.0.0"
   },
   "dependencies": {
-    "@11ty/eleventy-upgrade-help": "^3.0.1"
+    "@11ty/eleventy-upgrade-help": "^3.0.1",
+    "next": "^16.2.9",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
   }
 }
